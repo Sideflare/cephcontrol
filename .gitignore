@@ -1,0 +1,8 @@
+cephcontrol.json
+ceph-drives.json
+settings.json
+*.exe
+*.keyring
+keyring
+mac/icon.iconset/
+.DS_Store

@@ -1,0 +1,7 @@
+{
+  "nasHost": "192.168.1.55",
+  "smbUser": "ceph",
+  "clusterHost": "192.168.1.51",
+  "sshKey": "~/.ssh/id_ed25519",
+  "clusterName": "My Ceph cluster"
+}

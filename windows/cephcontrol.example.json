@@ -1,0 +1,24 @@
+{
+  "Title": "CephControl",
+  "Subtitle": "my-node  ·  Hyper-V Ceph node",
+  "NasHost": "192.168.1.55",
+  "SmbPreferred": { "LLM": ["192.168.1.56"] },
+  "DefaultLetters": { "AUDIO": "U", "VIDEO": "V", "PHOTOS": "P", "LLM": "L" },
+  "Native": {
+    "CephDokan": "C:\\Ceph\\Ceph\\bin\\ceph-dokan.exe",
+    "CephConf": "C:\\ProgramData\\ceph\\ceph.conf",
+    "CephId": "windows-client",
+    "CephRoot": "/"
+  },
+  "Node": {
+    "Enabled": true,
+    "VmName": "ceph-node",
+    "VmHost": "192.168.1.56",
+    "SshKey": "C:\\Users\\Administrator\\.ssh\\id_ed25519",
+    "Mon": "ceph-mon@ceph-node",
+    "Mgr": "ceph-mgr@ceph-node",
+    "Mds": "ceph-mds@ceph-node",
+    "Osds": [7, 15],
+    "CephIPv6": "fd00::50"
+  }
+}
